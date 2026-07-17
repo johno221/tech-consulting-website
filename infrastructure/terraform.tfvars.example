@@ -1,0 +1,3 @@
+domain_name         = "example.sk"
+hosted_zone_id      = "Z0123456789EXAMPLE"
+gitlab_project_path = "your-namespace/tech-consulting-website"
