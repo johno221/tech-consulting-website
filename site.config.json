@@ -2,16 +2,16 @@
   "brand": "Tech Consulting",
   "legalName": "Tech Consulting s. r. o.",
   "description": "Konzultačné a implementačné služby v oblasti DevOps, AWS, Azure, Kubernetes, CI/CD a monitoringu.",
-  "email": "info@example.sk",
+  "email": "info@tech-consulting.sk",
   "phone": "+421 907 478 041",
   "location": "Bratislava, Slovensko",
-  "fullAddress": "DOPLŇ ÚPLNÚ ADRESU",
+  "fullAddress": "Bratislavská 47, 841 06",
   "rate": "35 €",
   "rateUnit": "bez DPH / hod.",
   "companyId": "54829160",
   "taxId": "2121806027",
-  "vatId": "----",
+  "vatId": "niesme platcom DPH",
   "gitlabUrl": "https://github.com/johno221",
   "linkedinUrl": "https://www.linkedin.com/in/jan-balint-tech/",
-  "domain": "example.sk"
+  "domain": "tech-consulting.sk"
 }

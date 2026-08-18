@@ -2,6 +2,7 @@
 <html lang="sk">
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="assets/styles.css">
   <title>Firemné údaje | {{brand}}</title>
 </head>
@@ -18,7 +19,7 @@
         <div><dt>IČ DPH</dt><dd>{{vatId}}</dd></div>
         <div><dt>E-mail</dt><dd><a href="mailto:{{email}}">{{email}}</a></dd></div>
       </dl></div>
-      <p class="notice">Pred zverejnením nahraď všetky zástupné údaje skutočnými údajmi spoločnosti.</p>
+      <!-- <p class="notice">Pred zverejnením nahraď všetky zástupné údaje skutočnými údajmi spoločnosti.</p> -->
     </div>
   </main>
   {{FOOTER}}

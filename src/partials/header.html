@@ -1,15 +1,20 @@
 <header class="site-header">
   <div class="container nav-wrap">
-    <a class="brand" href="index.html" aria-label="{{brand}} – domov">
-      <span class="brand-mark" aria-hidden="true">TC</span>
-      <span>{{brand}}</span>
-    </a>
-    <nav aria-label="Hlavná navigácia">
+    <span class="tz-label">Europe/Bratislava</span>
+    <nav class="nav-pill" aria-label="Hlavná navigácia">
+      <a class="nav-icon" href="index.html" aria-label="Domov">
+        <span aria-hidden="true">TC</span>
+      </a>
       <a href="index.html#services">Služby</a>
       <a href="index.html#technology">Technológie</a>
       <a href="index.html#cooperation">Spolupráca</a>
       <a href="index.html#pricing">Cenník</a>
       <a class="nav-cta" href="index.html#contact">Kontakt</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Prepnúť denný/nočný režim" aria-pressed="false">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+      </button>
     </nav>
+    <span class="clock-time" id="clockTime" aria-live="off">--:--:--</span>
   </div>
 </header>
